@@ -1,0 +1,276 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class Timetable</title>
+
+    <style>
+        table {
+            margin: auto;
+            text-align: center;
+            border-collapse: collapse;
+            border: 2px solid black;
+        }
+
+        th, td {
+            text-align: center;
+            vertical-align: middle;
+            padding: 15px;
+            border: 1px solid black;
+        }
+
+        h1, h3 {
+            text-align: center;
+        }
+
+        thead th {
+            background-color: #e0c7fc;
+        }
+
+        .monday td { background-color: #E6F2FF; }
+        .tuesday td { background-color: #E6F8EC; }
+        .wednesday td { background-color: #FFFDE6; }
+        .thursday td { background-color: #FFF0E3; }
+        .friday td { background-color: #FFE8E8; }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>TIME TABLE</h1>
+    <h3>Bangalore Institute Of Technology<br>
+    V Sem, B Sec, Academic Year: 2026-27 (ODD)</h3>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Day</th>
+                <th>8:00 to 9:00</th>
+                <th>9:00 to 10:00</th>
+                <th>10:00 to 10:30</th>
+                <th>10:30 to 11:30</th>
+                <th>11:30 to 12:30</th>
+                <th>12:30 to 1:30</th>
+                <th>1:30 to 2:30</th>
+                <th>2:30 to 3:30</th>
+                <th>3:30 to 4:30</th>
+                <th>4:30 to 5:30</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+            <!-- MONDAY -->
+            <tr class="monday">
+                <th rowspan="3" style="background-color:#bddbfb;">MON</th>
+                <td>CNS</td>
+                <td>TOC</td>
+                <td rowspan="15" style="background-color:#b3afaf; font-weight:bold;">
+                    B<br>R<br>E<br>A<br>K
+                </td>
+                <td>AI</td>
+                <td>SE</td>
+                <td>RM</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+
+            <tr class="monday">
+                <td>KNP</td>
+                <td>SHG</td>
+                <td>MJ</td>
+                <td>MH</td>
+                <td>PKH</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+
+            <tr class="monday">
+                <td>523</td>
+                <td>523</td>
+                <td>523</td>
+                <td>523</td>
+                <td>523</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+
+
+            <!-- TUESDAY -->
+            <tr class="tuesday">
+                <th rowspan="3" style="background-color:#bff7d1;">TUE</th>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>AI</td>
+                <td>SE</td>
+                <td>TOC</td>
+                <td>CNS</td>
+                <td></td>
+            </tr>
+
+            <tr class="tuesday">
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>MJ</td>
+                <td>MH</td>
+                <td>SHG</td>
+                <td>KNP</td>
+                <td></td>
+            </tr>
+
+            <tr class="tuesday">
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>521</td>
+                <td>521</td>
+                <td>521</td>
+                <td>521</td>
+                <td></td>
+            </tr>
+
+
+            <!-- WEDNESDAY -->
+            <tr class="wednesday">
+                <th rowspan="3" style="background-color:#fbf6b8;">WED</th>
+                <td>RM</td>
+                <td>SE</td>
+                <td>TOC</td>
+                <td>AI</td>
+                <td rowspan="3" style="background-color:#b3afaf;"></td>
+                <td colspan="2" style="background-color:#bec5f7;">
+                    WT Lab/CNS Lab
+                </td>
+                <td></td>
+                <td></td>
+            </tr>
+
+            <tr class="wednesday">
+                <td>PKH</td>
+                <td>MH</td>
+                <td>SHG</td>
+                <td>MJ</td>
+                <td colspan="2" style="background-color:#bec5f7;">
+                    B1+B2/B3+B4
+                </td>
+                <td></td>
+                <td></td>
+            </tr>
+
+            <tr class="wednesday">
+                <td>523</td>
+                <td>523</td>
+                <td>523</td>
+                <td>523</td>
+                <td colspan="2" style="background-color:#bec5f7;">
+                    527B/503
+                </td>
+                <td></td>
+                <td></td>
+            </tr>
+
+
+            <!-- THURSDAY -->
+            <tr class="thursday">
+                <th rowspan="3" style="background-color:#fbd5b3;">THUR</th>
+                <td></td>
+                <td></td>
+                <td>Online</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+
+            <tr class="thursday">
+                <td></td>
+                <td></td>
+                <td>EVS</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+
+            <tr class="thursday">
+                <td></td>
+                <td></td>
+                <td>KRS</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+
+
+            <!-- FRIDAY -->
+            <tr class="friday">
+                <th rowspan="3" style="background-color:#f6bebe;">FRI</th>
+                <td colspan="2" style="background-color:#bec5f7;">
+                    WT Lab/CNS Lab
+                </td>
+                <td>TOC</td>
+                <td>CNS</td>
+                <td rowspan="3" style="background-color:#b3afaf;"></td>
+                <td>RM</td>
+                <td>SE</td>
+                <td></td>
+                <td></td>
+            </tr>
+
+            <tr class="friday">
+                <td colspan="2" style="background-color:#bec5f7;">
+                    B3+B4/B1+B2
+                </td>
+                <td>SHG</td>
+                <td>KNP</td>
+                <td>PKH</td>
+                <td>MH</td>
+                <td></td>
+                <td></td>
+            </tr>
+
+            <tr class="friday">
+                <td colspan="2" style="background-color:#bec5f7;">
+                    503/527B
+                </td>
+                <td>527C</td>
+                <td>527C</td>
+                <td>527C</td>
+                <td>527C</td>
+                <td></td>
+                <td></td>
+            </tr>
+
+        </tbody>
+
+        <tfoot>
+            <tr>
+                <td colspan="11">Class Time Table</td>
+            </tr>
+        </tfoot>
+
+    </table>
+
+</body>
+</html>

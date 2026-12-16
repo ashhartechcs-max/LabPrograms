@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <style>
+    #box{
+      width:fit-content;
+      background-color: grey;
+    }
+  </style>
+  <script>
+    function loadtext(){
+      var x=new XMLHttpRequest();
+      x.open("GET","data.txt",true);
+      x.onload=function(){
+        document.getElementById("p").innerText=x.responseText;
+      }
+      x.send();
+    }
+    function loadtextquery(){
+      $.ajax({
+        url:"data.txt",
+        success:function(data){
+          $("#q").html(data);
+        }
+      });
+    }
+    function loadjson(){
+      $.getJSON("data.json",function(data){
+        $("#s").html(
+          "name :"+data.name+"\n"+
+          "age :"+data.age+"\n"+
+          "course :"+data.course+"\n"
+        )
+      })
+    }
+    function parsejson(){
+      var x='{"name":"Ashhar" }'
+      var y=JSON.parse(x);
+      $("#t").html(
+        "name :"+y.name
+      )
+    }
+
+
+  </script>
+</head>
+<body>
+  <div class="box">
+    a)ajax without jguery
+    <button id="text" onclick="loadtext()">load text</button>
+    <p id="p"></p>
+  </div>
+  <div class="box">
+    a)ajax with jguery
+    <button id="hey" onclick="loadtextquery()">load text</button>
+    <p id="q"></p>
+  </div>
+  <div class="box">
+    a)load json with jquery
+    <button id="hi" onclick="loadjson()">load text</button>
+    <p id="s"></p>
+  </div>
+  <div class="box">
+    a)parse json
+    <button id="how" onclick="parsejson()">load text</button>
+    <p id="t"></p>
+  </div>
+</body>
+</html>
